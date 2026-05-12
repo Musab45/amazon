@@ -1,0 +1,139 @@
+.header {
+  background-color: #131921;
+  color: white;
+  padding: 10px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.header-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  gap: 20px;
+}
+
+.logo {
+  text-decoration: none;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.amazon {
+  background: linear-gradient(to right, #FF9900, #146EB4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.search-bar {
+  flex: 1;
+  display: flex;
+  margin: 0 20px;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 8px 10px;
+  border: none;
+  border-radius: 2px;
+}
+
+.search-bar button {
+  background-color: #FF9900;
+  border: none;
+  padding: 8px 15px;
+  cursor: pointer;
+  border-radius: 2px;
+}
+
+.search-bar button:hover {
+  background-color: #FFA500;
+}
+
+.header-links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.link {
+  text-decoration: none;
+  color: white;
+  cursor: pointer;
+}
+
+.link p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.link:hover {
+  color: #FF9900;
+}
+
+.link.admin-link {
+  background-color: #FF9900;
+  padding: 8px 12px;
+  border-radius: 4px;
+  color: black;
+  font-weight: bold;
+}
+
+.link.admin-link:hover {
+  background-color: #FFA500;
+  color: black;
+}
+
+.account {
+  cursor: pointer;
+}
+
+.account p:first-child {
+  font-size: 12px;
+  color: #ccc;
+}
+
+.account p:last-child {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.admin-badge {
+  font-size: 11px;
+  background-color: #FF9900;
+  color: black;
+  padding: 2px 6px;
+  border-radius: 3px;
+  display: inline-block;
+  margin: 3px 0;
+}
+
+.logout-btn {
+  cursor: pointer;
+  font-weight: normal;
+}
+
+.logout-btn:hover {
+  color: #FF9900;
+}
+
+.header-bottom {
+  background-color: #232f3e;
+  padding: 10px 20px;
+  display: flex;
+  gap: 20px;
+}
+
+.header-bottom .link {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.header-bottom .link:hover {
+  color: #FF9900;
+}
+
